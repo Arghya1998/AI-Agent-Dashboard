@@ -205,7 +205,7 @@ with web_tab:
 
     # Check button
     if st.button(
-        "Check",
+        "Search",
         key="web_check"
     ):
 
