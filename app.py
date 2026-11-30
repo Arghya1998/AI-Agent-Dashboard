@@ -1,4 +1,3 @@
-
 import os
 from pathlib import Path
 
@@ -206,9 +205,10 @@ with web_tab:
 
     # Check button
     if st.button(
-    "🔍 Search Web",
-    key="web_check"
-   ):
+        "Check",
+        key="web_check"
+    ):
+
         if not web_query.strip():
 
             st.warning("Please enter a search query.")
