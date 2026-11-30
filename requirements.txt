@@ -1,0 +1,11 @@
+langchain      # ai agents
+
+langchain-groq #LLM
+
+python-dotenv  # Secret keys
+
+ipykernel      # kernel support
+
+langchain_exa  # web search agent
+
+streamlit       # web app
